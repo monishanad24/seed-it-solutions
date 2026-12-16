@@ -18,14 +18,14 @@
       "questionId": "Q0.2",
       "title": "Print Newline Escape Sequence",
       "level": 1,
-      "category": "Math",
-      "difficulty": "Beginner",
+      "category": "General",
+      "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
-      "lastSolvedAt": "2026-12-16T07:23:04.859Z"
+      "folderPath": "Problems/Level-1/General/Q0.2-print-newline-escape-sequence",
+      "lastSolvedAt": "2026-12-16T16:22:03.698Z"
     },
     "Q0.3": {
       "questionId": "Q0.3",
@@ -81,5 +81,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:07:00.311Z"
+  "lastSynced": "2026-12-16T16:22:03.698Z"
 }
