@@ -15,9 +15,8 @@ from typing import *
 import sys
 
 def main():
-    
   print("Let's learn 'C' together with \"SEED\" Team");
-    
+  pass
 
 if __name__ == '__main__':
     main()
