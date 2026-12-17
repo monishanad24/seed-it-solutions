@@ -157,9 +157,9 @@
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-17T14:20:55.305Z"
     },
-    "Q0.9": {
-      "questionId": "Q0.9",
-      "title": "Print Integer with Explicit Sign",
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -167,10 +167,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-17T15:26:39.141Z"
+      "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
+      "lastSolvedAt": "2026-12-17T15:26:40.506Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:26:39.141Z"
+  "lastSynced": "2026-12-17T15:26:40.506Z"
 }
