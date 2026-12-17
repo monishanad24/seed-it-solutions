@@ -57,14 +57,14 @@
       "questionId": "Q0.5",
       "title": "Read and Print Integer",
       "level": 1,
-      "category": "Math",
-      "difficulty": "Beginner",
+      "category": "General",
+      "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Math/Q0.5-read-and-print-integer",
-      "lastSolvedAt": "2026-12-16T09:50:12.410Z"
+      "folderPath": "Problems/Level-1/General/Q0.5-read-and-print-integer",
+      "lastSolvedAt": "2026-12-17T14:20:16.260Z"
     },
     "Q0.6": {
       "questionId": "Q0.6",
@@ -107,5 +107,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:20:05.214Z"
+  "lastSynced": "2026-12-17T14:20:16.260Z"
 }
