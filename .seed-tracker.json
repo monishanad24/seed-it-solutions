@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.13-area-of-a-circle",
       "lastSolvedAt": "2026-12-17T14:20:45.060Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-17T14:20:55.305Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:20:45.060Z"
+  "lastSynced": "2026-12-17T14:20:55.305Z"
 }
