@@ -91,8 +91,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
       "lastSolvedAt": "2026-12-16T16:22:07.499Z"
+    },
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.7-print-float-with-3-decimals",
+      "lastSolvedAt": "2026-12-17T14:20:05.214Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:19:55.125Z"
+  "lastSynced": "2026-12-17T14:20:05.214Z"
 }
