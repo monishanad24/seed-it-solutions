@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
       "lastSolvedAt": "2026-12-17T14:20:25.672Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
+      "lastSolvedAt": "2026-12-17T14:20:34.830Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:20:25.672Z"
+  "lastSynced": "2026-12-17T14:20:34.830Z"
 }
