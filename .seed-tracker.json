@@ -195,8 +195,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
       "lastSolvedAt": "2026-12-17T15:31:23.492Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "lastSolvedAt": "2026-12-17T15:31:42.886Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:31:27.999Z"
+  "lastSynced": "2026-12-17T15:31:42.886Z"
 }
