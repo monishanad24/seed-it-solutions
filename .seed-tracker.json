@@ -169,8 +169,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
       "lastSolvedAt": "2026-12-17T15:26:40.506Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T15:29:08.437Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:26:40.506Z"
+  "lastSynced": "2026-12-17T15:29:08.437Z"
 }
