@@ -273,8 +273,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.18-format-float-with-variable-precision",
       "lastSolvedAt": "2026-12-18T09:16:44.791Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-18T09:19:03.845Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T09:16:44.791Z"
+  "lastSynced": "2026-12-18T09:19:03.845Z"
 }
