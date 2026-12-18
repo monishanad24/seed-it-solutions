@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-18T04:20:33.610Z"
+    },
+    "Q0.17": {
+      "questionId": "Q0.17",
+      "title": "Octal or Hexadecimal to Decimal",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal",
+      "lastSolvedAt": "2026-12-18T09:14:29.667Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T04:20:33.610Z"
+  "lastSynced": "2026-12-18T09:14:29.667Z"
 }
