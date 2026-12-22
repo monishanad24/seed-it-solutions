@@ -299,8 +299,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-18T09:22:31.115Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T16:24:17.993Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T09:22:31.115Z"
+  "lastSynced": "2026-12-22T16:24:17.993Z"
 }
