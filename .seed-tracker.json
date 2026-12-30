@@ -429,8 +429,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
       "lastSolvedAt": "2026-12-29T12:48:03.761Z"
+    },
+    "Q0.323": {
+      "questionId": "Q0.323",
+      "title": "Top K Frequent Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.323-top-k-frequent-elements",
+      "lastSolvedAt": "2026-12-30T13:50:09.304Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T12:48:03.761Z"
+  "lastSynced": "2026-12-30T13:50:09.304Z"
 }
